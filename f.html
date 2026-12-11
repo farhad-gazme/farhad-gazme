@@ -1,0 +1,365 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>یدک‌کش فرهاد گزمه</title>
+
+<style>
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+  font-family: Tahoma, sans-serif;
+}
+
+body {
+  background: #101010;
+  color: white;
+  line-height: 1.9;
+}
+
+header {
+  background: #080808;
+  border-bottom: 2px solid #c9a227;
+  padding: 22px 8%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 15px;
+}
+
+.logo {
+  color: #e5bd4d;
+  font-size: 24px;
+  font-weight: bold;
+}
+
+nav {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+nav a {
+  color: white;
+  text-decoration: none;
+  padding: 8px 12px;
+  border-radius: 8px;
+}
+
+nav a:hover {
+  background: #c9a227;
+  color: black;
+}
+
+.hero {
+  min-height: 420px;
+  padding: 65px 20px;
+  text-align: center;
+  background: linear-gradient(135deg, #171717, #29210e);
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+}
+
+.hero h1 {
+  color: #e5bd4d;
+  font-size: 36px;
+  margin-bottom: 15px;
+}
+
+.hero p {
+  color: #ddd;
+  font-size: 17px;
+  margin-bottom: 25px;
+}
+
+.truck {
+  font-size: 85px;
+  margin: 15px;
+}
+
+.btn {
+  display: inline-block;
+  background: #c9a227;
+  color: #111;
+  padding: 12px 25px;
+  border: none;
+  border-radius: 9px;
+  text-decoration: none;
+  font-weight: bold;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.btn:hover {
+  background: #f0d477;
+  transform: translateY(-3px);
+}
+
+.container {
+  width: 88%;
+  max-width: 1100px;
+  margin: 55px auto;
+}
+
+h2 {
+  color: #e5bd4d;
+  text-align: center;
+  margin-bottom: 25px;
+}
+
+.services {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(210px, 1fr));
+  gap: 20px;
+}
+
+.card {
+  background: #1c1c1c;
+  border: 1px solid #66521e;
+  border-radius: 15px;
+  padding: 25px;
+  text-align: center;
+  transition: 0.3s;
+}
+
+.card:hover {
+  transform: translateY(-5px);
+  border-color: #e5bd4d;
+}
+
+.card .symbol {
+  font-size: 43px;
+  margin-bottom: 10px;
+}
+
+.card h3 {
+  color: #e5bd4d;
+  margin-bottom: 10px;
+}
+
+.card p {
+  color: #ccc;
+  font-size: 14px;
+  margin-bottom: 15px;
+}
+
+form {
+  background: #1c1c1c;
+  border: 1px solid #66521e;
+  border-radius: 15px;
+  padding: 25px;
+  max-width: 650px;
+  margin: auto;
+}
+
+input, select, textarea {
+  width: 100%;
+  padding: 13px;
+  margin: 9px 0;
+  border: 1px solid #66521e;
+  border-radius: 8px;
+  background: #101010;
+  color: white;
+  outline: none;
+}
+
+input:focus, select:focus, textarea:focus {
+  border-color: #e5bd4d;
+}
+
+textarea {
+  resize: vertical;
+  min-height: 90px;
+}
+
+form button {
+  width: 100%;
+  margin-top: 12px;
+}
+
+.contact {
+  text-align: center;
+}
+
+.phone {
+  color: #e5bd4d;
+  font-size: 28px;
+  direction: ltr;
+  margin: 15px 0;
+}
+
+footer {
+  background: #080808;
+  border-top: 2px solid #c9a227;
+  text-align: center;
+  padding: 22px;
+  color: #aaa;
+  margin-top: 60px;
+}
+
+#message {
+  color: #e5bd4d;
+  text-align: center;
+  margin-top: 15px;
+}
+
+@media(max-width: 600px) {
+  header {
+    justify-content: center;
+    text-align: center;
+  }
+
+  .hero h1 {
+    font-size: 27px;
+  }
+
+  .container {
+    width: 92%;
+  }
+}
+</style>
+</head>
+
+<body>
+
+<header>
+  <div class="logo">یدک‌کش فرهاد گزمه</div>
+
+  <nav>
+    <a href="#home">صفحه اصلی</a>
+    <a href="#services">خدمات</a>
+    <a href="#request">ثبت درخواست</a>
+    <a href="#contact">تماس با ما</a>
+  </nav>
+</header>
+
+<section class="hero" id="home">
+  <div class="truck">🚛</div>
+  <h1>یدک‌کش فرهاد گزمه</h1>
+  <p>ارائه خدمات حمل خودرو و امداد جاده‌ای</p>
+  <a href="#request" class="btn">ثبت درخواست خدمات</a>
+</section>
+
+<section class="container" id="services">
+  <h2>خدمات ما</h2>
+
+  <div class="services">
+
+    <div class="card">
+      <div class="symbol">🚘</div>
+      <h3>حمل خودرو</h3>
+      <p>انتقال خودرو به مقصد موردنظر شما</p>
+      <button class="btn" onclick="chooseService('حمل خودرو')">
+        انتخاب خدمت
+      </button>
+    </div>
+
+    <div class="card">
+      <div class="symbol">🔧</div>
+      <h3>خودروی خراب</h3>
+      <p>کمک برای انتقال خودروهای خراب</p>
+      <button class="btn" onclick="chooseService('خودروی خراب')">
+        انتخاب خدمت
+      </button>
+    </div>
+
+    <div class="card">
+      <div class="symbol">🛣️</div>
+      <h3>امداد جاده‌ای</h3>
+      <p>خدمات حمل خودرو در مسیرهای جاده‌ای</p>
+      <button class="btn" onclick="chooseService('امداد جاده‌ای')">
+        انتخاب خدمت
+      </button>
+    </div>
+
+    <div class="card">
+      <div class="symbol">🚗</div>
+      <h3>انتقال خودرو</h3>
+      <p>انتقال خودرو به محل دلخواه شما</p>
+      <button class="btn" onclick="chooseService('انتقال خودرو')">
+        انتخاب خدمت
+      </button>
+    </div>
+
+  </div>
+</section>
+
+<section class="container" id="request">
+  <h2>ثبت درخواست خدمات</h2>
+
+  <form onsubmit="sendRequest(event)">
+    <input type="text" id="name" placeholder="نام و نام خانوادگی" required>
+
+    <input type="tel" id="phone" placeholder="شماره تماس" required>
+
+    <select id="service" required>
+      <option value="">انتخاب نوع خدمات</option>
+      <option>حمل خودرو</option>
+      <option>خودروی خراب</option>
+      <option>امداد جاده‌ای</option>
+      <option>انتقال خودرو</option>
+    </select>
+
+    <input type="text" id="origin" placeholder="مبدأ">
+
+    <input type="text" id="destination" placeholder="مقصد">
+
+    <textarea id="description" placeholder="توضیحات بیشتر"></textarea>
+
+    <button type="submit" class="btn">
+      ثبت درخواست
+    </button>
+
+    <p id="message"></p>
+  </form>
+</section>
+
+<section class="container contact" id="contact">
+  <h2>تماس با یدک‌کش فرهاد گزمه</h2>
+
+  <div class="card">
+    <div class="symbol">📞</div>
+    <h3>برای تماس گرفتن به این شماره زنگ بزنید</h3>
+
+    <div class="phone">09115220917</div>
+
+    <a href="tel:09115220917" class="btn">
+      تماس با ما
+    </a>
+  </div>
+</section>
+
+<footer>
+  <p>یدک‌کش فرهاد گزمه</p>
+  <p>ارائه خدمات حمل خودرو و امداد جاده‌ای</p>
+  <p>شماره تماس: 09115220917</p>
+</footer>
+
+<script>
+function chooseService(service) {
+  document.getElementById("service").value = service;
+  document.getElementById("request").scrollIntoView({
+    behavior: "smooth"
+  });
+}
+
+function sendRequest(event) {
+  event.preventDefault();
+
+  let name = document.getElementById("name").value;
+
+  document.getElementById("message").innerText =
+    "درخواست شما، " + name +
+    "، در این نمونه ثبت شد. برای هماهنگی با شماره 09115220917 تماس بگیرید.";
+
+  event.target.reset();
+}
+</script>
+
+</body>
+</html>
